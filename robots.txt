@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://iddrisuibrahim2948-creator.github.io/green-focus-africa/sitemap.xml
